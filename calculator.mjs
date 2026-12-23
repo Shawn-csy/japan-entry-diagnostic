@@ -40,8 +40,17 @@ export function calculate(input) {
   }
   const finished = lane('finished', get('finishedDomestic') + get('labeling'), 0);
   const bulk = lane('bulk', get('bulkDomestic') + get('packing'), fixed / qty);
-  const delta = finished.detail.map((x,i) => x.variable - bulk.detail[1-i].variable);
+  const delta = finished.detail.map((x,i) => {
+    const other = bulk.detail[1-i].variable;
+    const difference = x.variable - other;
+    // Ignore only floating-point roundoff, not genuine fractional-yen differences.
+    const roundoff = 8 * Number.EPSILON * Math.max(1,x.variable,other);
+    return Math.abs(difference) <= roundoff ? 0 : difference;
+  });
   const atQty = delta.map(n => n - fixed/qty);
-  const breakEven = [...delta].reverse().map(n => n <= 0 ? null : Math.max(1, Math.ceil(fixed / n)));
+  const breakEven = [...delta].reverse().map(n => {
+    if (fixed === 0) return n >= 0 ? 1 : null;
+    return n <= 0 ? null : Math.max(1, Math.ceil(fixed / n));
+  });
   return {finished,bulk,delta,atQty,breakEven,price,qty,fx,months,fixed,fee,revenue};
 }

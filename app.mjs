@@ -44,7 +44,9 @@ function refresh() {
   add(results,'p','分裝每件節省：未攤固定費 '+range(v.delta,yen)+'；按測試量攤提後 '+range(v.atQty,yen)+'（負數表示較貴）。');
   const [lower,upper] = v.breakEven;
   const count = n => money.format(n)+' 件';
-  const threshold = lower === null ? '這組成本下無法打平' : upper === null ? '有利估計 '+count(lower)+'，保守估計無法打平' : range(v.breakEven,count);
+  const threshold = v.fixed === 0 && v.delta.every(n => n === 0)
+    ? '兩方案每件成本相同，任何正數件量都打平'
+    : lower === null ? '這組成本下無法打平' : upper === null ? '有利估計 '+count(lower)+'，保守估計無法打平' : range(v.breakEven,count);
   add(results,'p','分裝成本打平：'+threshold+'。');
   add(results,'p',v.months < 6 ? '保存期偏短：先扣除運輸、通關與通路庫存天數。' : '確認通路要求的剩餘保存期限，試算未扣除在途與庫存時間。');
   add(results,'p',v.price===null?'未填日本售價：請先調查相同規格競品與通路價格，不預填市場價格帶。':'通路後單件收入 '+yen(v.revenue)+'。');

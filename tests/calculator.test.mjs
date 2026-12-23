@@ -37,3 +37,11 @@ test('invalid inputs fail closed',()=>{
    assert.throws(()=>calculate({...sample,...patch}),RangeError);
  }
 });
+test('equal unit costs break even at any quantity only with no fixed cost',()=>{
+ const equal=calculate({...sample,packing:344,fixed:0});
+ assert.deepEqual(equal.delta,[0,0]);
+ assert.deepEqual(equal.breakEven,[1,1]);
+ assert.deepEqual(calculate({...sample,packing:344,fixed:1}).breakEven,[null,null]);
+ assert.deepEqual(calculate({...sample,packing:345,fixed:0}).breakEven,[null,null]);
+ assert.deepEqual(calculate({...sample,packing:343,fixed:0}).breakEven,[1,1]);
+});
