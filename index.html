@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<title>日本進場診斷｜台灣品牌的第一步</title>
+<link rel="stylesheet" href="./style.css"><script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header class="mast"><a href="#top">日本進場診斷 <span>JAPAN ENTRY</span></a><small>內部預覽</small></header>
+<main id="top">
+<section class="hero">
+<p class="eyebrow">台灣品牌・日本市場</p>
+<h1>你的產品進日本，<br>先算清楚再投入。</h1>
+<p class="lede">給已有銷售基礎的台灣茶與常溫伴手禮品牌。先比較兩種進場方式、看懂成本與風險，再決定要不要做第一批。</p>
+<div class="actions"><a class="button" href="#estimate">先做成本推估</a><a href="#apply">查看診斷申請表 →</a></div>
+</section>
+<section class="split" aria-label="適合對象">
+<article class="panel"><h2>適合先算</h2><p>已有穩定銷售、能提供產品規格，想用小量測試驗證日本通路。</p></article>
+<article class="panel"><h2>建議先等</h2><p>產品尚未上市、需要冷鏈，或期望保證銷量與上架。</p></article>
+</section>
+<section class="band"><p class="eyebrow">01 / 診斷交付</p><h2>把「要不要進」變成能做的三件事</h2><ol class="deliver"><li><strong>確認門檻</strong><p>整理成分、日文標示、進口主體與保存期限的待查事項。</p></li><li><strong>比較通路與成本</strong><p>看客群、競品價格帶、最小測試批與每盒毛利。</p></li><li><strong>排出 90 天行動</strong><p>寫出優先順序、風險與需要專業確認的項目。</p></li></ol></section>
+<section id="estimate" class="band">
+<p class="eyebrow">02 / 成本推估</p><h2>成品進口 vs. 日本分裝</h2>
+<p>所有預填數字都是虛構示範，不是即時匯率、運費或適用稅率。可以改成自己的假設，不需留下聯絡資料。</p>
+<noscript><p>請啟用 JavaScript 才能在瀏覽器內試算。</p></noscript>
+<form id="calculator" autocomplete="off">
+<fieldset class="fields"><legend>商品與通路</legend>
+<label>產品類別<select name="category"><option>茶禮盒</option><option>茶葉</option><option>其他常溫伴手禮</option></select></label>
+<label>台灣售價（NT$）<input name="twPrice" type="number" min="1" max="1000000" value="590" required></label>
+<label>毛重（g／件）<input name="grams" type="number" min="1" max="1000000" value="400" required></label>
+<label>保存期限（月）<input name="months" type="number" min="1" max="120" value="12" required></label>
+<label>測試數量（件）<input name="qty" type="number" min="1" max="1000000" value="300" required></label>
+<label>日本售價（¥／件，可留空）<input name="price" type="number" min="1" max="100000000" value="2980"></label>
+<label>假設匯率（NT$／¥）<input name="fx" type="number" min="0.001" max="10000" step="0.001" value="0.220" required></label>
+<label>匯率基準日（可留空）<input name="fxDate" type="date"></label>
+<label>運送方式<select name="channel"><option>空運</option><option>海運</option><option>國際快遞</option><option>郵政</option></select></label>
+<label>通路抽成（%）<input name="fee" type="number" min="0" max="100" step="0.1" value="0" required></label>
+</fieldset>
+<details open><summary>兩種方案的成本明細</summary>
+<div class="split cost-grid">
+<fieldset class="fields"><legend>成品進口</legend>
+<label>產品成本（NT$／件）<input name="finishedProduct" type="number" min="0" max="100000000" step="0.01" value="220" required></label>
+<label>國際運費（NT$／件，可留空）<input name="finishedFreight" type="number" min="0" max="100000000" step="0.01" value="55"></label>
+<label>關稅假設（%）<input name="finishedDuty" type="number" min="0" max="100" step="0.1" value="8" required></label>
+<label>日本運輸倉儲（¥／件）<input name="finishedDomestic" type="number" min="0" max="100000000" value="60" required></label>
+<label>日文貼標（¥／件）<input name="labeling" type="number" min="0" max="100000000" value="34" required></label>
+</fieldset>
+<fieldset class="fields"><legend>散裝進口、日本分裝</legend>
+<label>散裝產品成本（NT$／件）<input name="bulkProduct" type="number" min="0" max="100000000" step="0.01" value="176" required></label>
+<label>國際運費（NT$／件，可留空）<input name="bulkFreight" type="number" min="0" max="100000000" step="0.01" value="44"></label>
+<label>關稅假設（%）<input name="bulkDuty" type="number" min="0" max="100" step="0.1" value="4" required></label>
+<label>日本運輸倉儲（¥／件）<input name="bulkDomestic" type="number" min="0" max="100000000" value="60" required></label>
+<label>分裝成本（¥／件）<input name="packing" type="number" min="0" max="100000000" value="174" required></label>
+<label>分裝固定成本（¥）<input name="fixed" type="number" min="0" max="100000000" value="150000" required></label>
+</fieldset></div>
+</details>
+<p class="hint">運費留空會改用明示的虛構區間，不會把未知成本當成零。關稅以商品＋國際運費為簡化基礎，不是報關計算。</p>
+<button class="button" type="submit">更新試算</button>
+</form>
+<div id="results" class="result panel" aria-live="polite"><p>填完上方條件，按「更新試算」。</p></div>
+</section>
+<section class="band example"><p class="eyebrow">03 / 茶禮盒示範・非客戶案例</p><h2>300 盒先走成品，不急著在日本分裝。</h2><p>假設售價 ¥2,980，成品每盒 ¥1,444，分裝每盒 ¥1,274（未攤固定費），單盒成本差 ¥170。分裝固定費 ¥150,000，數學交會約 882 盒，實際要到 <strong>883 整盒</strong>才不比成品貴。300 盒攤完後，分裝為 ¥1,774／盒。</p><p>先確認進口主體、日文標示與必要檢驗，再用小量測試價格與包裝。</p></section>
+<section class="band"><p class="eyebrow">04 / 診斷流程</p><h2>從初步試算到進場決策</h2><p>準備商品資料 → 決策者通話 → 確認委託與報價 → 交付結論與檢查清單。價格、時程與收件方式待確認；目前不收款。</p></section>
+<section id="apply" class="band">
+<p class="eyebrow">05 / 申請流程預覽</p><h2>申請日本進場診斷</h2>
+<p><strong>請用虛構資料測試。</strong>目前沒有收件端，不會傳送、儲存或回覆。試算結果可帶入本次預覽，不會寫進網址。</p>
+<p id="carry">尚未帶入成本試算。</p>
+<form id="application" autocomplete="off">
+<fieldset class="fields"><legend>品牌與產品資料</legend>
+<label>品牌名稱<input name="brand" required maxlength="120"></label>
+<label>聯絡人姓名<input name="name" required maxlength="120"></label>
+<label>職稱／決策角色<input name="role" required maxlength="120"></label>
+<label>Email（虛構）<input name="email" type="email" required maxlength="254"></label>
+<label>電話或 LINE（選填）<input name="contact" maxlength="120"></label>
+<label>官網／電商／社群網址<input name="website" type="url" pattern="https?://.+" placeholder="https://example.com" required maxlength="500"></label>
+<label>產品名稱與規格<input name="product" required maxlength="200"></label>
+<label>產品類別<select name="category"><option>茶禮盒</option><option>茶葉</option><option>其他常溫伴手禮</option></select></label>
+<label>台灣售價（NT$）<input name="twPrice" type="number" min="1" max="1000000" required></label>
+<label>目前月銷量<select name="sales" required><option value="">請選擇</option><option>未開始銷售</option><option>1–99 件</option><option>100–499 件</option><option>500 件以上</option></select></label>
+<label>毛利區間<select name="margin" required><option value="">請選擇</option><option>低於 30%</option><option>30–49%</option><option>50% 以上</option><option>尚未確認</option></select></label>
+<label>保存期限與保存方式<input name="storage" required maxlength="160"></label>
+<label>已有日文標示或包裝<select name="label" required><option value="">請選擇</option><option>有</option><option>沒有</option><option>規劃中</option></select></label>
+<label>已有日本進口商或夥伴<select name="importer" required><option value="">請選擇</option><option>有</option><option>沒有</option><option>洽談中</option></select></label>
+<label>目標檔期<select name="timing" required><option value="">請選擇</option><option>3 個月內</option><option>半年內</option><option>半年以上</option><option>尚未確認</option></select></label>
+<label>測試批預算<select name="budget" required><option value="">請選擇</option><option>NT$5 萬以下</option><option>NT$5–15 萬</option><option>NT$15 萬以上</option><option>尚未確認</option></select></label>
+</fieldset>
+<fieldset class="checks" data-required-group><legend>日本市場經驗（至少一項）</legend><label><input type="checkbox" name="experience" value="none">尚無</label><label><input type="checkbox" name="experience" value="fair">展會／快閃</label><label><input type="checkbox" name="experience" value="ecommerce">跨境電商</label><label><input type="checkbox" name="experience" value="retail">日本通路</label></fieldset>
+<fieldset class="checks" data-required-group><legend>目前最大阻礙（至少一項）</legend><label><input type="checkbox" name="blocks" value="label">標示／合規</label><label><input type="checkbox" name="blocks" value="channel">通路／客群</label><label><input type="checkbox" name="blocks" value="logistics">物流／成本</label><label><input type="checkbox" name="blocks" value="other">其他</label></fieldset>
+<label>補充阻礙或想先解決的問題（選填）<textarea name="question" maxlength="1000" rows="3"></textarea></label>
+<label class="check"><input type="checkbox" name="consent" required>我知道這是預覽，只填虛構資料。</label>
+<label class="check"><input type="checkbox" name="marketing">示範行銷同意欄位（選填，不會寄送）</label>
+<button class="button" type="submit">測試申請流程</button>
+<p id="application-status" role="status"></p>
+</form></section>
+<section class="band"><p class="eyebrow">06 / 常見問題</p><h2>先把界線說清楚</h2>
+<details><summary>這是正式報價嗎？</summary><p>不是。輸入值都是使用者假設，正式成本須另行確認。</p></details>
+<details><summary>沒有日本進口商也能開始嗎？</summary><p>可以先做成本推估，整理待確認的進口與標示安排；不承諾媒合或執行。</p></details>
+<details><summary>診斷後一定要買後續服務嗎？</summary><p>不用。可以依診斷結果自行執行、另找合作方或先暫緩。</p></details>
+</section>
+</main>
+<footer>內部功能預覽・不蒐集資料。結果不是法律、稅務、進口或投資建議，不保證上架、銷售或獲利。</footer>
+</body>
+</html>
